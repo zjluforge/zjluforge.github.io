@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>张坚禄 | 个人简介</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; }
+    .hero, .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    h2 { margin: 0 0 14px; font-size: 20px; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .muted { color: var(--muted); }
+    .tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 0 8px 8px 0;
+      font-size: 13px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    ul { padding-left: 18px; margin: 8px 0 0; }
+    .item { padding: 14px 0; border-top: 1px solid var(--line); }
+    .item:first-of-type { border-top: 0; padding-top: 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>张坚禄</h1>
+      <p class="muted">长安大学 · 汽车服务工程 · 汽车电子方向</p>
+      <p>本科在读，方向为汽车电子与嵌入式开发。做过 FSAE 整车电气、400V 方程式 BMS，以及经纬恒润 BMS 软件实习。熟悉 MCU 底层、CAN/CAN FD、AUTOSAR 工具链，也能做原理图和 PCB 设计。</p>
+      <div>
+        <span class="tag">嵌入式软件</span>
+        <span class="tag">BMS</span>
+        <span class="tag">AUTOSAR</span>
+        <span class="tag">CAN / CAN FD</span>
+        <span class="tag">PCB 设计</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>教育经历</h2>
+      <div class="item">
+        <h3>长安大学（211、双一流）</h3>
+        <p class="muted">2023.9 – 至今 · 汽车服务工程 · 本科 · 汽车电子方向</p>
+        <p>课程与项目集中在单片机、车载总线和电池管理。</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>实习经历</h2>
+      <div class="item">
+        <h3>北京经纬恒润科技股份有限公司 · 嵌入式软件开发实习生</h3>
+        <p class="muted">2026.7 – 2026.9</p>
+        <ul>
+          <li>在 BMS AUTOSAR 工程中使用 Polyspace 做静态代码分析，排查溢出、越界、除零、未初始化变量等问题。</li>
+          <li>高风险缺陷由 162 个降至 32 个，文件和函数模块达到 100% 静态分析覆盖率。</li>
+          <li>负责 NXP MC33774 复杂驱动测试，覆盖接口、功能逻辑和异常场景，并跟进问题闭环。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>项目经历</h2>
+      <div class="item">
+        <h3>400V 电动方程式 BMS · 软件/硬件架构负责人</h3>
+        <p class="muted">2025.8 – 至今</p>
+        <ul>
+          <li>基于 NXP S32K344，使用 Vector DaVinci 与 EB Tresos 搭建 AUTOSAR BMU 软件栈。</li>
+          <li>硬件链路为 S32K344、MC33665A、MC33774A，完成 TPL 菊花链采集和 500 kbit/s CAN 整车通信。</li>
+          <li>用 Simulink/Stateflow 做 SOC、热管理、故障诊断和均衡等应用层建模。</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>中国大学生电动无人方程式 · 整车电气系统负责人</h3>
+        <p class="muted">2023.12 – 2025.11</p>
+        <ul>
+          <li>负责整车电气架构、安全电路、VCU 应用层和高压模块通信策略。</li>
+          <li>完成 IMD、BMS 故障锁存、BSPD、TSAL 等安全相关电路的原理图设计与调试。</li>
+          <li>支撑电动方程式赛车获 2025 赛季国家级一等奖，无人车获国家级三等奖。</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>无人方程式 RES 遥控急停系统 · 项目负责人</h3>
+        <p class="muted">2024.1 – 2025.8</p>
+        <ul>
+          <li>发送端 STM32F405，接收端 STM32F103，集成 LoRa、CAN，控制赛车安全回路与 EBS 回路。</li>
+          <li>基于 RT-Thread 开发遥控器软件，完成屏幕显示、电压监测和无线通信。</li>
+          <li>城市封闭道路实测遥控距离 1200 m，通信延时小于 100 ms。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>专业技能</h2>
+      <ul>
+        <li>C 语言，STM32 / NXP S32K344 底层开发，CAN、CAN FD、SPI、UART、ADC 等外设驱动</li>
+        <li>Vector DaVinci、EB Tresos，AUTOSAR 基础软件配置与集成</li>
+        <li>Simulink / Stateflow 建模，需求、用例、数据字典和模型覆盖率统计</li>
+        <li>嘉立创 EDA 原理图与 PCB Layout，具备 2–6 层板设计经验</li>
+        <li>CAN / UDS / DBC 通信测试，Polyspace 静态分析</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>荣誉与专利</h2>
+      <ul>
+        <li>2026.7 第十四届中国青少年科技创新大赛 中国科协主席奖</li>
+        <li>2025.11 中国大学生电动方程式大赛 国家级一等奖</li>
+        <li>2024.12 RoboCup 机器人世界杯中国赛 机器人寻宝 国家级一等奖</li>
+        <li>2024.10 中国大学生无人方程式大赛 国家级三等奖</li>
+        <li>发明专利：《一种赛车遥控器及方程式赛车》</li>
+        <li>发明专利：《基于 NRBO 优化模型的电动汽车能耗预测方法及装置》</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>联系方式</h2>
+      <p>邮箱：<a href="mailto:2023900487@chd.edu.cn">2023900487@chd.edu.cn</a></p>
+      <p>GitHub：<a href="https://github.com/zjluforge">github.com/zjluforge</a></p>
+    </section>
+  </div>
+</body>
+</html>
