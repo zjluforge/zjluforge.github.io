@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>张坚禄 | 完善简历</title>
   <style>
-    body { margin: 0; background: #eef2f6; color: #1f2937; font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
-    .page { width: min(860px, calc(100% - 32px)); margin: 24px auto; background: #fff; padding: 36px 40px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); }
-    h1 { margin: 0 0 6px; font-size: 32px; }
-    h2 { margin: 26px 0 10px; font-size: 18px; border-bottom: 2px solid #1d4ed8; padding-bottom: 6px; }
+    body { margin: 0; background: #faf9f5; color: #252522; font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .page { width: min(860px, calc(100% - 32px)); margin: 24px auto; background: #fff; padding: 36px 40px; box-shadow: 0 18px 40px rgba(70, 58, 42, 0.08); }
+    h1 { margin: 0 0 6px; font-size: 36px; font-family: Georgia, "Songti SC", SimSun, serif; font-weight: 400; }
+    h2 { margin: 26px 0 10px; font-size: 18px; border-bottom: 1px solid rgba(37,37,34,0.12); padding-bottom: 6px; }
     h3 { margin: 14px 0 4px; font-size: 16px; }
-    p, li { line-height: 1.65; }
+    p, li { line-height: 1.7; }
     .muted { color: #6b7280; }
     .top { display: flex; justify-content: space-between; gap: 20px; }
     img { width: 108px; height: 144px; object-fit: cover; border-radius: 8px; }
     ul { margin: 6px 0 0; padding-left: 18px; }
-    a { color: #1d4ed8; }
+    li { margin-bottom: 6px; }
+    a { color: #c46b4a; }
     @media print {
       body { background: #fff; }
       .page { box-shadow: none; margin: 0; width: auto; }
@@ -29,9 +30,9 @@
     <div class="top">
       <div>
         <h1>张坚禄</h1>
-        <p class="muted">求职意向：汽车嵌入式软件开发 / 汽车电子硬件开发</p>
+        <p>求职意向：汽车嵌入式软件开发 / 汽车电子硬件开发</p>
         <p>邮箱：2023900487@chd.edu.cn　GitHub：github.com/zjluforge</p>
-        <p class="muted">英语四级 498　驾驶证 C1　本科在读</p>
+        <p>英语四级 498　驾驶证 C1　本科在读</p>
       </div>
       <img src="assets/portrait.jpg" alt="张坚禄" />
     </div>
@@ -39,49 +40,71 @@
     <h2>教育背景</h2>
     <h3>长安大学（211、双一流）　汽车服务工程　本科　汽车电子方向</h3>
     <p class="muted">2023.9 – 至今</p>
-    <p>主修课程：电工与电子技术基础、C 语言、汽车电子控制基础与单片机原理、电动汽车技术、汽车理论、SolidWorks 三维造型。</p>
+    <p>长安大学汽车服务工程，汽车电子方向；课程与竞赛项目集中在单片机、车载总线和电池管理。北京经纬恒润 BMS 软件实习，以及大学生方程式 400V BMS、遥控急停系统的软硬件负责人完整项目。</p>
+    <p>主修课程：电工与电子技术基础、机械设计基础、C 语言基础、汽车理论、电动汽车技术、汽车电子控制基础与单片机原理、SolidWorks 三维造型。</p>
 
     <h2>专业技能</h2>
     <ul>
-      <li>软件：C 语言，STM32F1/F4、NXP S32K1/K3 底层开发，CAN / CAN FD、SPI、UART、ADC、DMA；熟悉 RT-Thread，了解 Linux 基本命令与调试。</li>
-      <li>汽车电子：Vector DaVinci、EB Tresos、NXP BMS SDK、MC33665A / MC33774A 菊花链、DBC / UDS 通信测试、Simulink / Stateflow、Polyspace。</li>
-      <li>硬件：嘉立创 EDA 原理图与 PCB Layout，具备 2–6 层板经验，熟悉电源功率走线和车载 CAN/CAN FD 布线；能独立完成样品焊接、调试和故障定位。</li>
+      <li>熟悉 C 语言，STM32 / NXP S32K344 MCU 底层开发，CAN / CAN FD、SPI、UART、ADC 等外设驱动；Vector DaVinci、EB Tresos 工具链。</li>
+      <li>熟悉 NXP BMS SDK、MC33774 / MC33665A AFE 菊花链驱动，高压 BMS 硬件架构；Polyspace 静态代码分析，ISO 26262 功能安全基础。</li>
+      <li>熟悉 TPL3 菊花链 / 环网、高压 BMS BMU–AFE–PHY 架构及 CAN FD 双网段划分。</li>
+      <li>熟练 Simulink/Stateflow：无人 ASW 策略与状态机建模，需求理解、基于需求编写用例、数据字典、模型覆盖率统计。</li>
+      <li>熟悉 CAN / UDS / DBC 与通信测试；能按整车需求做模块归属与需求分解并落地。</li>
+      <li>熟练嘉立创 EDA，原理图绘制、PCB Layout，具备 2–6 层板设计经验，熟悉电源功率走线、车载 CAN / CAN FD 总线布线规则及 EMC 基础。</li>
+      <li>精通 STM32F1/F4、NXP S32K1/K3 系列 MCU 外设硬件，熟悉 GPIO、UART、SPI、ADC、DMA、TIM 等外设硬件电路。</li>
+      <li>熟练示波器、万用表、逻辑分析仪、CAN 分析仪，可独立完成硬件故障定位、样品调试与性能验证。</li>
+      <li>熟练使用电烙铁、热风枪、恒温加热台完成贴片 / 直插元器件焊接、BGA 拆焊、电路板维修返修。</li>
+      <li>了解 RT-Thread 实时操作系统，掌握 Linux 基础命令，了解 AUTOSAR 基础。</li>
     </ul>
 
     <h2>实习经历</h2>
     <h3>北京经纬恒润科技股份有限公司　嵌入式软件开发实习生</h3>
     <p class="muted">2026.7 – 2026.9</p>
     <ul>
-      <li>基于 BMS AUTOSAR 工程使用 Polyspace 做静态代码分析，定位算术溢出、缓冲区越界、除零、未初始化变量等运行时风险，并完成缺陷修复闭环。</li>
-      <li>高风险缺陷由 162 个降至 32 个，文件和函数模块静态分析覆盖率达到 100%。</li>
-      <li>负责 NXP MC33774 复杂驱动测试，覆盖接口、功能逻辑、通信中断和数据异常场景，输出测试记录并支撑版本迭代。</li>
+      <li>静态代码分析与质量保障：基于 BMS AUTOSAR 工程使用 Polyspace 对嵌入式 C 代码进行静态分析，基于抽象解释与语义分析技术定位运行时错误（如算术溢出、缓冲区越界、除零、未初始化变量等）；逐条排查并修复工具报出的编码缺陷与违规问题，高风险缺陷由 162 个降至 32 个，消减 80% 以上高危隐患；文件、函数模块达到 100% 静态分析覆盖率，满足 ISO 26262 功能安全标准的代码质量要求。</li>
+      <li>BMS 芯片复杂驱动测试：负责 NXP MC33774 18 通道锂离子电池控制器 IC 的复杂驱动（CDD）模块测试工作。该芯片为通过 ISO 26262 ASIL D 功能安全认证的模拟前端（AFE）器件，支持高精度电芯电压监测（全温范围误差小于 1.5 mV）、温度采集、被动均衡控制及菊花链通信。设计测试用例覆盖驱动接口、功能逻辑及异常场景（如通信中断、数据错乱等），完成全面验证；定位并调试驱动运行中的问题，输出测试记录与问题台账，跟进问题闭环，保障 BMS 芯片驱动功能的稳定可靠，支撑新能源 BMS 软件版本迭代。</li>
+      <li>配合团队完成 AUTOSAR 模块集成调试，同步整理测试文档、支撑新能源 BMS 软件版本迭代。</li>
     </ul>
 
     <h2>项目经历</h2>
-    <h3>400V 电动方程式 BMS　软件/硬件架构负责人</h3>
+    <h3>400V 电动方程式 BMS（AUTOSAR）　软件/硬件架构负责人</h3>
     <p class="muted">2025.8 – 至今</p>
     <ul>
-      <li>基于 NXP S32K344，使用 Vector DaVinci 与 EB Tresos 搭建 AUTOSAR BMU 软件栈，面向 108 串高压电池包管理。</li>
-      <li>硬件架构为 S32K344 + MC33665A + MC33774A，完成 TPL 菊花链枚举、电压采集和 500 kbit/s CAN 整车通信。</li>
-      <li>使用 Simulink/Stateflow 完成 SOC、热管理、故障诊断和均衡建模，按 MBD 流程开展 MIL 仿真和代码一致性评估。</li>
+      <li>项目背景：基于 NXP S32K344 搭建 Vector Classic + EB Tresos 的 BMU 软件栈，目标 108 串（6×MC33774A）高压包管理，配合车队 400V 平台迭代。</li>
+      <li>BMU 硬件架构：主导 BMU 器件选型与模块划分：S32K344 + FS26 + MC33665A + SPI 数字隔离 + 三路 CAN FD；Pack 侧 6×774。</li>
+      <li>AUTOSAR 集成与代码生成：使用 DaVinci Configurator 完成 BswM、EcuM、Os、Com、CanIf 等基础软件模块配置；EB Tresos 生成 MCAL 驱动，搭配 NXP Phy_665a、Bcc_774a、Bms_common 组件，完成 GenData 配置与 IAR 工程联调。</li>
+      <li>665 + 774 通信链路：MC33665A 作为 TPL 桥，实现 SPI + Sideband 通信；完成 MC33774A 电压 / 温度 / 均衡 AFE 采集驱动开发，包含 Phy/Bcc 初始化、链唤醒、设备枚举、周期采集与电压 / 温采的断路诊断。</li>
+      <li>TPL 拓扑与配置：规划 108 串 6 片菊花链环网；硬件 TPL0 出链、经 6 片 774 回到 TPL2 形成环网；软件侧配置上链 / 下链设备。</li>
+      <li>导入 BMU 的 DBC，在 DaVinci 配置 FlexCAN0、500 kbit/s 扩展帧，生成 CAN 协议栈组件，配置周期报文组，实现 BMS 与整车 VCU 可靠 CAN 通信，实时上报电池状态、故障信息。</li>
+      <li>基于 Simulink/Stateflow 开展 BMS 应用层建模，完成 SOC 估算、热管理、故障诊断、电芯均衡等 SWC 状态机建模与仿真；梳理电池包软硬件需求、编写功能用例与数据字典，开展 MIL 模型在环仿真，完成模型覆盖率统计与分析；基于 MBD 流程，使用 Embedded Coder 生成代码，对接 AUTOSAR 架构，评估生成代码与原始需求一致性。</li>
     </ul>
 
-    <h3>中国大学生电动无人方程式　整车电气系统负责人</h3>
+    <h3>中国大学生电动无人方程式汽车大赛（FSAE）　整车电气系统负责人</h3>
     <p class="muted">2023.12 – 2025.11</p>
     <ul>
-      <li>负责整车电气架构、线束拓扑、控制器布局和接口定义，统筹线束、硬件、软件、电池四组集成。</li>
-      <li>完成 IMD、BMS 故障锁存、BSPD、TSAL 等安全电路的原理图、PCB 和调试；用硬件自锁实现高压切断和故障记忆。</li>
-      <li>参与 VCU 应用层和高压模块通信策略，覆盖上下电、扭矩监控、热管理和安全保护。</li>
-      <li>成果：2025 电动方程式全国一等奖，无人驾驶方程式全国三等奖，整车一次通过电气安全检查。</li>
+      <li>硬件电路设计：独立绘制整车布线图及线控制原理图，完成 IMD（绝缘监测）、BMS 故障锁存、BSPD（制动安全保护）、TSAL（高压指示灯）等关键安全电路板的原理图设计与 PCB 调试，全链路通过整车电气安全测试。</li>
+      <li>安全回路设计：基于高压互锁逻辑，采用 D 锁存器负反馈构成硬件自锁电路，设计电池系统安全回路硬件逻辑，实现紧急状态下继电器强制切断并保持故障状态，确保高压系统可靠关断与故障记忆。</li>
+      <li>牵头整车电气系统方案设计，完成原理图评审、线束拓扑、控制器布局与接插件分配，保障高压与低压系统兼容性。</li>
+      <li>团队协调：统筹线束、硬件、软件、电池四组设计进度与接口定义，统一电气架构，确保各子系统按期集成。</li>
+      <li>负责整车 VCU 架构设计与应用层软件开发，包含驾驶模式管理、扭矩协调、制动能量回收、故障诊断与状态机控制。</li>
+      <li>基于 S32K344 进行 MCU 底层配置与 AUTOSAR 集成，完成 MCAL、CAN、SPI、ADC 等驱动开发与接口适配。</li>
+      <li>基于 Simulink 建立整车控制策略与模型库，参与需求分析、功能用例编写、数据字典定义及模型覆盖率统计；建立 MBD 开发流程，完成从需求建模、MIL 到代码生成及集成测试的全流程验证。</li>
+      <li>负责 VCU 与 BMS、MCU、BDU 等高压模块的通信逻辑与故障策略开发，实现整车上下电、扭矩监控、热管理及安全保护。</li>
+      <li>参与整车台架测试与实车调试，完成功能验证、故障注入测试及控制参数优化。</li>
+      <li>成果：支撑电动方程式赛车斩获 2025 赛季国家级一等奖，无人驾驶赛车获国家级三等奖，整车一次性通过电气安全检查。</li>
     </ul>
 
-    <h3>无人方程式 RES 遥控急停系统　项目负责人 / 软硬件开发</h3>
+    <h3>无人方程式 RES 遥控急停系统开发　项目负责人 / 软硬件开发者</h3>
     <p class="muted">2024.1 – 2025.8</p>
     <ul>
-      <li>发送端 STM32F405RG，接收端 STM32F103C8T6，集成 LoRa 与 CAN，直接控制安全回路和 EBS 回路。</li>
-      <li>基于 RT-Thread 完成任务划分、屏幕显示、电压监测、倾倒检测、按键滤波，以及心跳保活和丢包重传。</li>
-      <li>发送端采用 IP2368 实现快充、电量指示和热管理，并完成产品说明书与调试流程文档。</li>
-      <li>成果：封闭道路实测遥控距离 1200 m，通信延时小于 100 ms，相关发明专利已受理。</li>
+      <li>硬件模块：发送端采用 STM32F405RG，接收端使用 STM32F103C8T6，集成 LoRa 无线通信模块、CAN 收发器，直接控制赛车安全回路与 EBS（电制动）回路；搭载 IP2368 电源管理芯片实现发送端 100W 超级快充，并配置蜂鸣器错误报警、LED 状态指示及电池热管理散热系统。</li>
+      <li>软件模块：基于 RT-Thread 实时操作系统开发遥控器软件，驱动 ili9341 SPI 屏幕显示参数，融合六轴陀螺仪姿态传感器实现倾倒检测，ADC 监测电池电压实现欠压报警保护，GPIO 控制外部设备，UART 串口对接 LoRa 模块。</li>
+      <li>负责项目固件架构与实现：基于 RT-Thread 设计任务划分，实现主控逻辑、GUI 子系统与外设管理。</li>
+      <li>实现与整合外设驱动：开发并调试 ADC、PWM、UART、CAN、I2C 与 SDIO 驱动，完成板级接口与 HAL 封装，保证与上层任务的稳定交互。</li>
+      <li>输入与控制逻辑：实现遥控器按键、摇杆与旋钮的采样与滤波、状态机与事件分发，优化响应与去抖处理以满足实时控制要求。</li>
+      <li>通信链路：LoRa 无线双向通信，定义应用层协议实现遥控指令下发与状态回传，支持丢包重传与心跳保活机制。</li>
+      <li>工具链与交付：使用 Gitee 维护项目工程，使用 RT-Thread Studio 进行编译与烧写，撰写项目文档与调试流程，降低新成员上手成本。</li>
+      <li>成果：城市封闭道路实测遥控距离达 1200 m，通信延时小于 100 ms，相关发明专利已受理；助力 2025 赛季国家级三等奖。</li>
     </ul>
 
     <h2>荣誉奖励</h2>

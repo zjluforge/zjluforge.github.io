@@ -4,240 +4,255 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>张坚禄 | 汽车电子与嵌入式开发</title>
-  <meta name="description" content="张坚禄个人主页：长安大学汽车电子方向，FSAE 电气、400V BMS、遥控急停与硬件开发。" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <meta name="description" content="张坚禄个人主页：长安大学汽车服务工程，汽车电子方向。求职意向为汽车嵌入式软件开发与汽车电子硬件开发。" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top">张坚禄</a>
       <nav class="nav-links">
-        <a href="#about">简介</a>
-        <a href="#experience">经历</a>
         <a href="#projects">项目</a>
         <a href="#works">作品</a>
+        <a href="#experience">经历</a>
         <a href="#awards">荣誉</a>
-        <a href="#contact">联系</a>
+        <a href="#about">关于</a>
+        <a href="resume.html">简历</a>
+        <button class="icon-btn" id="theme-toggle" type="button">深色</button>
+        <a href="https://github.com/zjluforge">GitHub</a>
       </nav>
     </div>
   </header>
 
-  <main id="top" class="wrap">
-    <section class="hero">
-      <img class="portrait" src="assets/portrait.jpg" alt="张坚禄证件照" />
-      <div>
-        <p class="kicker">Automotive Electronics · Embedded Systems</p>
-        <h1>张坚禄</h1>
-        <p class="lead">长安大学汽车服务工程本科，汽车电子方向。做过方程式赛车整车电气、400V BMS、无人车遥控急停，以及经纬恒润 BMS 软件实习。能从需求、原理图、PCB 做到 MCU 底层、CAN 通信和应用层策略。</p>
-        <div class="tags">
-          <span class="tag">BMS / AUTOSAR</span>
-          <span class="tag">S32K344 / STM32</span>
-          <span class="tag">CAN / CAN FD</span>
-          <span class="tag">PCB Layout</span>
-          <span class="tag">Simulink / Stateflow</span>
-        </div>
-        <div class="hero-actions" style="margin-top:18px;">
-          <a class="btn" href="#projects">查看项目</a>
-          <a class="btn ghost" href="resume.html">打印版简历</a>
-        </div>
-        <div class="stats">
-          <div class="stat"><b>FSAE</b><span>整车电气负责人</span></div>
-          <div class="stat"><b>400V</b><span>方程式 BMS 架构</span></div>
-          <div class="stat"><b>1200 m</b><span>遥控急停实测距离</span></div>
-          <div class="stat"><b>CET-4</b><span>英语四级 498 分</span></div>
-        </div>
-      </div>
-    </section>
+  <section class="hero" id="top">
+    <div>
+      <h1>张坚禄</h1>
+      <p class="hero-quote">长安大学汽车服务工程本科，汽车电子方向。<br />求职意向：汽车嵌入式软件开发 / 汽车电子硬件开发。</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 1440 420" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f7d7c4" stop-opacity="0" />
+            <stop offset="100%" stop-color="#f7d7c4" stop-opacity="0.55" />
+          </linearGradient>
+        </defs>
+        <rect width="1440" height="420" fill="url(#sky)" />
+        <circle cx="1080" cy="118" r="46" fill="#e7a07a" opacity="0.85" />
+        <path d="M0 268 L90 214 L170 248 L260 176 L350 236 L470 158 L580 228 L690 170 L810 240 L930 150 L1060 226 L1180 168 L1300 230 L1440 188 L1440 420 L0 420 Z" fill="#d9ddd8" />
+        <path d="M0 308 L120 250 L230 292 L340 228 L470 286 L600 214 L730 278 L860 230 L990 292 L1130 236 L1260 286 L1440 248 L1440 420 L0 420 Z" fill="#cfd4d0" />
+        <path d="M0 348 L140 300 L280 336 L430 286 L580 332 L740 292 L900 338 L1060 300 L1220 340 L1440 308 L1440 420 L0 420 Z" fill="#c3c9c6" />
+      </svg>
+    </div>
+  </section>
 
-    <section id="about">
-      <div class="section-title">
-        <h2>个人简介</h2>
-        <p>软件、硬件和整车电气都能落地</p>
-      </div>
-      <div class="grid-2">
-        <article class="card">
-          <h3>我在做什么</h3>
-          <p class="muted">围绕新能源汽车电子，把电池管理、整车控制和安全回路做成可上车验证的系统。实习阶段做过 AUTOSAR BMS 的静态分析和 AFE 驱动测试；竞赛阶段负责过电气架构、安全板卡和遥控急停系统。</p>
-        </article>
-        <article class="card">
-          <h3>教育背景</h3>
-          <p><strong>长安大学（211、双一流）</strong></p>
-          <p class="muted">2023.9 – 至今 · 汽车服务工程 · 本科 · 汽车电子方向</p>
-          <p class="muted">主修电工电子、C 语言、汽车电子控制、单片机原理、电动汽车技术和 SolidWorks。</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="section-title">
-        <h2>实习与技能</h2>
-        <p>先把能独立完成的事情写清楚</p>
-      </div>
-      <div class="timeline">
-        <article class="card">
-          <div class="meta">2026.7 – 2026.9</div>
-          <h3>北京经纬恒润科技股份有限公司 · 嵌入式软件开发实习生</h3>
-          <ul>
-            <li>在 BMS AUTOSAR 工程中使用 Polyspace 做静态分析，定位溢出、越界、除零和未初始化变量等问题。</li>
-            <li>高风险缺陷由 162 个降至 32 个，文件和函数模块达到 100% 静态分析覆盖率。</li>
-            <li>负责 NXP MC33774 复杂驱动测试，覆盖接口、功能逻辑、通信中断和数据异常，并跟进问题闭环。</li>
-          </ul>
-        </article>
-      </div>
-      <div class="grid-3" style="margin-top:16px;">
-        <article class="card">
-          <h3>嵌入式软件</h3>
-          <p class="muted">C 语言，STM32F1/F4、S32K1/K3，CAN、CAN FD、SPI、UART、ADC、DMA。熟悉 RT-Thread，了解 Linux 基本调试。</p>
-        </article>
-        <article class="card">
-          <h3>汽车电子工具链</h3>
-          <p class="muted">Vector DaVinci、EB Tresos、NXP BMS SDK、DBC/UDS 测试、Simulink/Stateflow、Embedded Coder、Polyspace。</p>
-        </article>
-        <article class="card">
-          <h3>硬件与调试</h3>
-          <p class="muted">嘉立创 EDA 原理图和 2–6 层 PCB，电源与车载总线布线。能用示波器、逻辑分析仪、CAN 分析仪做样品调试，也会焊接和返修。</p>
-        </article>
-      </div>
-    </section>
-
+  <main class="wrap">
     <section id="projects">
-      <div class="section-title">
-        <h2>项目经历</h2>
-        <p>按职责和结果整理，不堆砌空话</p>
+      <div class="section-head">
+        <h2><span>01</span>项目经历</h2>
       </div>
-      <div class="grid-2">
-        <article class="project">
-          <img src="assets/pcb-layout.jpg" alt="BMS 相关 PCB Layout" />
-          <div class="project-body">
-            <div class="meta">2025.8 – 至今 · 软件/硬件架构负责人</div>
-            <h3>400V 电动方程式 BMS</h3>
-            <ul>
-              <li>基于 S32K344，用 DaVinci 和 EB Tresos 搭建 AUTOSAR BMU 软件栈，目标 108 串高压包管理。</li>
-              <li>硬件链路为 S32K344、MC33665A、MC33774A，完成 TPL 菊花链采集和 500 kbit/s CAN 通信。</li>
-              <li>用 Simulink/Stateflow 做 SOC、热管理、故障诊断和均衡建模，并按 MBD 流程评估生成代码。</li>
-            </ul>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/tsal-board.jpg" alt="FSAE 故障复位与 TSAL 集成板" />
-          <div class="project-body">
-            <div class="meta">2023.12 – 2025.11 · 整车电气系统负责人</div>
-            <h3>中国大学生电动无人方程式</h3>
-            <ul>
-              <li>负责整车电气架构、线束拓扑、安全电路和 VCU 应用层，覆盖上下电、扭矩监控和故障保护。</li>
-              <li>完成 IMD、BMS 故障锁存、BSPD、TSAL 等安全板原理图、PCB 和调试，并用硬件自锁实现故障记忆。</li>
-              <li>支撑 2025 赛季电动方程式全国一等奖、无人方程式全国三等奖，整车一次通过电气安全检查。</li>
-            </ul>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/remote.jpg" alt="FSAE 遥控急停发射端内部电路" />
-          <div class="project-body">
-            <div class="meta">2024.1 – 2025.8 · 项目负责人</div>
-            <h3>无人方程式 RES 遥控急停系统</h3>
-            <ul>
-              <li>发送端 STM32F405RG，接收端 STM32F103C8T6，集成 LoRa 和 CAN，直接控制安全回路与 EBS 回路。</li>
-              <li>基于 RT-Thread 完成屏幕显示、电压监测、倾倒检测、心跳保活和丢包重传。</li>
-              <li>发送端用 IP2368 做快充和热管理。封闭道路实测遥控距离 1200 m，延时小于 100 ms。</li>
-            </ul>
-          </div>
-        </article>
-        <article class="project">
-          <img src="assets/voron.jpg" alt="自制 Voron 2.4 3D 打印机" />
-          <div class="project-body">
-            <div class="meta">个人项目 · 机电装调</div>
-            <h3>Voron 2.4 三维打印机</h3>
-            <ul>
-              <li>独立完成机架、运动系统、电控接线和后期调试，覆盖步进驱动、加热、限位和主板接线。</li>
-              <li>用于遥控器外壳、结构件和赛用辅助零件的快速打样，缩短硬件迭代周期。</li>
-            </ul>
-          </div>
-        </article>
-      </div>
+
+      <article class="project">
+        <img src="assets/pcb-layout.jpg" alt="BMS 相关 PCB Layout" />
+        <div class="project-body">
+          <div class="meta">2025.8 – 至今 · 软件/硬件架构负责人</div>
+          <h3>400V 电动方程式 BMS（AUTOSAR）</h3>
+          <ul>
+            <li>项目背景：基于 NXP S32K344 搭建 Vector Classic + EB Tresos 的 BMU 软件栈，目标 108 串（6×MC33774A）高压包管理，配合车队 400V 平台迭代。</li>
+            <li>BMU 硬件架构：主导 BMU 器件选型与模块划分：S32K344 + FS26 + MC33665A + SPI 数字隔离 + 三路 CAN FD；Pack 侧 6×774。</li>
+            <li>AUTOSAR 集成与代码生成：使用 DaVinci Configurator 完成 BswM、EcuM、Os、Com、CanIf 等基础软件模块配置；EB Tresos 生成 MCAL 驱动，搭配 NXP Phy_665a、Bcc_774a、Bms_common 组件，完成 GenData 配置与 IAR 工程联调。</li>
+            <li>665 + 774 通信链路：MC33665A 作为 TPL 桥，实现 SPI + Sideband 通信；完成 MC33774A 电压 / 温度 / 均衡 AFE 采集驱动开发，包含 Phy/Bcc 初始化、链唤醒、设备枚举、周期采集与电压 / 温采的断路诊断。</li>
+            <li>TPL 拓扑与配置：规划 108 串 6 片菊花链环网；硬件 TPL0 出链、经 6 片 774 回到 TPL2 形成环网；软件侧配置上链 / 下链设备。</li>
+            <li>导入 BMU 的 DBC，在 DaVinci 配置 FlexCAN0、500 kbit/s 扩展帧，生成 CAN 协议栈组件，配置周期报文组，实现 BMS 与整车 VCU 可靠 CAN 通信，实时上报电池状态、故障信息。</li>
+            <li>基于 Simulink/Stateflow 开展 BMS 应用层建模，完成 SOC 估算、热管理、故障诊断、电芯均衡等 SWC 状态机建模与仿真；梳理电池包软硬件需求、编写功能用例与数据字典，开展 MIL 模型在环仿真，完成模型覆盖率统计与分析；基于模型设计（MBD）流程，使用 Embedded Coder 生成代码，对接 AUTOSAR 架构，评估生成代码与原始需求一致性。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/tsal-board.jpg" alt="FSAE 故障复位与 TSAL 集成板" />
+        <div class="project-body">
+          <div class="meta">2023.12 – 2025.11 · 整车电气系统负责人</div>
+          <h3>中国大学生电动无人方程式汽车大赛（FSAE）</h3>
+          <ul>
+            <li>硬件电路设计：独立绘制整车布线图及线控制原理图，完成 IMD（绝缘监测）、BMS 故障锁存、BSPD（制动安全保护）、TSAL（高压指示灯）等关键安全电路板的原理图设计与 PCB 调试，全链路通过整车电气安全测试。</li>
+            <li>安全回路设计：基于高压互锁逻辑，采用 D 锁存器负反馈构成硬件自锁电路，设计电池系统安全回路硬件逻辑，实现紧急状态下继电器强制切断并保持故障状态，确保高压系统可靠关断与故障记忆。</li>
+            <li>牵头整车电气系统方案设计，完成原理图评审、线束拓扑、控制器布局与接插件分配，保障高压与低压系统兼容性。</li>
+            <li>团队协调：统筹线束、硬件、软件、电池四组设计进度与接口定义，统一电气架构，确保各子系统按期集成。</li>
+            <li>负责整车 VCU 架构设计与应用层软件开发，包含驾驶模式管理、扭矩协调、制动能量回收、故障诊断与状态机控制。</li>
+            <li>基于 S32K344 进行 MCU 底层配置与 AUTOSAR 集成，完成 MCAL、CAN、SPI、ADC 等驱动开发与接口适配。</li>
+            <li>基于 Simulink 建立整车控制策略与模型库，参与需求分析、功能用例编写、数据字典定义及模型覆盖率统计；建立基于模型设计（MBD）开发流程，完成从需求建模、模型在环仿真（MIL）到代码生成及集成测试的全流程验证。</li>
+            <li>负责 VCU 与 BMS、MCU、BDU 等高压模块的通信逻辑与故障策略开发，实现整车上下电、扭矩监控、热管理及安全保护。</li>
+            <li>参与整车台架测试与实车调试，完成功能验证、故障注入测试及控制参数优化，提升整车控制稳定性与可靠性。</li>
+            <li>成果：支撑电动方程式赛车斩获 2025 赛季国家级一等奖，无人驾驶赛车获国家级三等奖，整车一次性通过电气安全检查。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="assets/remote.jpg" alt="FSAE 遥控急停发射端内部电路" />
+        <div class="project-body">
+          <div class="meta">2024.1 – 2025.8 · 项目负责人 / 软硬件开发者</div>
+          <h3>无人方程式 RES 遥控急停系统开发</h3>
+          <ul>
+            <li>硬件模块：发送端采用 STM32F405RG，接收端使用 STM32F103C8T6，集成 LoRa 无线通信模块、CAN 收发器，直接控制赛车安全回路与 EBS（电制动）回路；搭载 IP2368 电源管理芯片实现发送端 100W 超级快充，并配置蜂鸣器错误报警、LED 状态指示及电池热管理散热系统。</li>
+            <li>软件模块：基于 RT-Thread 实时操作系统开发遥控器软件，驱动 ili9341 SPI 屏幕显示参数，融合六轴陀螺仪姿态传感器实现倾倒检测，ADC 监测电池电压实现欠压报警保护，GPIO 控制外部设备，UART 串口对接 LoRa 模块。</li>
+            <li>负责项目固件架构与实现：基于 RT-Thread 设计任务划分，实现主控逻辑、GUI 子系统与外设管理。</li>
+            <li>实现与整合外设驱动：开发并调试 ADC、PWM、UART、CAN、I2C 与 SDIO 驱动，完成板级接口与 HAL 封装，保证与上层任务的稳定交互。</li>
+            <li>输入与控制逻辑：实现遥控器按键、摇杆与旋钮的采样与滤波、状态机与事件分发，优化响应与去抖处理以满足实时控制要求。</li>
+            <li>通信链路：LoRa 无线双向通信，定义应用层协议实现遥控指令下发与状态回传，支持丢包重传与心跳保活机制。</li>
+            <li>工具链与交付：使用 Gitee 维护项目工程，使用 RT-Thread Studio 进行编译与烧写，撰写项目文档与调试流程，降低新成员上手成本。</li>
+            <li>成果：城市封闭道路实测遥控距离达 1200 m，通信延时小于 100 ms，相关发明专利已受理；助力 2025 赛季国家级三等奖。</li>
+          </ul>
+        </div>
+      </article>
     </section>
 
     <section id="works">
-      <div class="section-title">
-        <h2>硬件作品</h2>
-        <p>原理图、PCB、样机和装调记录</p>
+      <div class="section-head">
+        <h2><span>02</span>硬件作品</h2>
       </div>
+      <p class="section-lead">以下为方程式赛车安全电路、高压相关配电、嘉立创 EDA 中的 PCB Layout，以及自制 Voron 2.4 三维打印机的装调记录。安全板覆盖 IMD、BMS 故障锁存、BSPD、TSAL 等关键电路；遥控器外壳采用 ABS 三维打印成型。</p>
       <div class="gallery">
-        <img src="assets/safety-board.jpg" alt="安全电源与故障诊断电路板" />
-        <img src="assets/power-box.jpg" alt="高压相关配电与继电器盒" />
-        <img src="assets/pcb-layout.jpg" alt="嘉立创 EDA 中的双板 Layout" />
-        <img src="assets/voron-electronics.jpg" alt="Voron 打印机电控接线" />
+        <figure>
+          <img src="assets/safety-board.jpg" alt="安全电源与故障诊断电路板" />
+          <figcaption>安全电源与故障诊断电路板。对应简历中 IMD、BMS 故障锁存、BSPD、TSAL 等关键安全电路板的原理图设计与 PCB 调试。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/power-box.jpg" alt="高压相关配电与继电器盒" />
+          <figcaption>高压相关配电与继电器盒。用于整车高压与低压系统集成，配合安全回路实现紧急状态下继电器切断。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/pcb-layout.jpg" alt="嘉立创 EDA 中的双板 Layout" />
+          <figcaption>嘉立创 EDA 中的双板 Layout。具备 2–6 层板设计经验，熟悉电源功率走线和车载 CAN / CAN FD 总线布线规则。</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/voron-electronics.jpg" alt="Voron 打印机电控接线" />
+          <figcaption>自制 Voron 2.4 三维打印机电控接线。覆盖步进驱动、加热、限位和主板接线，用于结构件和赛用辅助零件打样。</figcaption>
+        </figure>
+      </div>
+      <article class="card work-note">
+        <img src="assets/voron.jpg" alt="自制 Voron 2.4 3D 打印机" />
+        <div>
+          <h3>Voron 2.4 三维打印机</h3>
+          <p>独立完成机架、运动系统、电控接线和后期调试。打印机用于遥控器外壳、结构件和赛用辅助零件的快速打样。遥控器产品说明书中写明，发射端外壳采用 ABS 三维打印成型。</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <div class="section-head">
+        <h2><span>03</span>实习与技能</h2>
+      </div>
+      <article class="card">
+        <div class="meta">2026.7 – 2026.9</div>
+        <h3>北京经纬恒润科技股份有限公司 · 嵌入式软件开发实习生</h3>
+        <ul>
+          <li>静态代码分析与质量保障：基于 BMS AUTOSAR 工程使用 Polyspace 对嵌入式 C 代码进行静态分析，基于抽象解释与语义分析技术定位运行时错误（如算术溢出、缓冲区越界、除零、未初始化变量等）；逐条排查并修复工具报出的编码缺陷与违规问题，高风险缺陷由 162 个降至 32 个，消减 80% 以上高危隐患；文件、函数模块达到 100% 静态分析覆盖率，满足 ISO 26262 功能安全标准的代码质量要求。</li>
+          <li>BMS 芯片复杂驱动测试：负责 NXP MC33774 18 通道锂离子电池控制器 IC 的复杂驱动（CDD）模块测试工作。该芯片为通过 ISO 26262 ASIL D 功能安全认证的模拟前端（AFE）器件，支持高精度电芯电压监测（全温范围误差小于 1.5 mV）、温度采集、被动均衡控制及菊花链通信。设计测试用例覆盖驱动接口、功能逻辑及异常场景（如通信中断、数据错乱等），完成驱动接口、功能逻辑与异常场景的全面验证；定位并调试驱动运行中的问题，输出测试记录与问题台账，跟进问题闭环，保障 BMS 芯片驱动功能的稳定可靠，支撑新能源 BMS 软件版本迭代。</li>
+          <li>配合团队完成 AUTOSAR 模块集成调试，同步整理测试文档、支撑新能源 BMS 软件版本迭代。</li>
+        </ul>
+      </article>
+      <div class="skill-list">
+        <article class="card">
+          <h3>软件与汽车电子</h3>
+          <ul>
+            <li>熟悉 C 语言，STM32 / NXP S32K344 MCU 底层开发，CAN / CAN FD、SPI、UART、ADC 等外设驱动；Vector DaVinci、EB Tresos 工具链。</li>
+            <li>熟悉 NXP BMS SDK、MC33774 / MC33665A AFE 菊花链驱动，高压 BMS 硬件架构；Polyspace 静态代码分析，ISO 26262 功能安全基础。</li>
+            <li>熟悉 TPL3 菊花链 / 环网（LOOPBACK_METHOD_1/2）、高压 BMS BMU–AFE–PHY 架构及 CAN FD 双网段划分。</li>
+            <li>熟练 Simulink/Stateflow：无人 ASW 策略与状态机建模，需求理解、基于需求编写用例、数据字典、模型覆盖率统计。</li>
+            <li>熟悉 CAN / UDS / DBC 与通信测试；能按整车需求做模块归属与需求分解并落地。</li>
+            <li>了解 RT-Thread 实时操作系统，掌握 Linux 基础命令，了解 AUTOSAR 基础。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>硬件与调试</h3>
+          <ul>
+            <li>熟练嘉立创 EDA，原理图绘制、PCB Layout，具备 2–6 层板设计经验，熟悉电源功率走线、车载 CAN / CAN FD 总线布线规则及 EMC 基础。</li>
+            <li>精通 STM32F1/F4、NXP S32K1/K3 系列 MCU 外设硬件，熟悉 GPIO、UART、SPI、ADC、DMA、TIM 等外设硬件电路。</li>
+            <li>熟练示波器、万用表、逻辑分析仪、CAN 分析仪，可独立完成硬件故障定位、样品调试与性能验证。</li>
+            <li>熟练使用电烙铁、热风枪、恒温加热台完成贴片 / 直插元器件焊接、BGA 拆焊、电路板维修返修，掌握温度参数调控与焊接不良处理。</li>
+          </ul>
+        </article>
       </div>
     </section>
 
     <section id="awards">
-      <div class="section-title">
-        <h2>荣誉、专利与证书</h2>
-        <p>日期和奖项已按证书核对</p>
+      <div class="section-head">
+        <h2><span>04</span>荣誉与专利</h2>
       </div>
+      <p class="section-lead">国家级奖项五项，省部级奖项二项，校级奖项十余项。下列证书与简历中的获奖条目对应。</p>
       <div class="grid-2">
         <article class="award">
           <img src="assets/award-fsae-2025.jpg" alt="2025 方程式获奖证书" />
           <div class="award-body">
-            <h3>2025 中国大学生电动方程式全国一等奖</h3>
-            <p class="muted">同期无人驾驶方程式全国三等奖。证书显示本人为参赛队员。</p>
+            <h3>2025 年 11 月，中国大学生电动方程式大赛 国家级一等奖</h3>
+            <p>同期无人驾驶方程式大赛国家级三等奖。整车一次性通过电气安全检查。</p>
           </div>
         </article>
         <article class="award">
           <img src="assets/award-robocup.jpg" alt="RoboCup 机器人寻宝一等奖" />
           <div class="award-body">
-            <h3>2024.11 RoboCup 机器人世界杯中国赛一等奖</h3>
-            <p class="muted">机器人旅游 - 机器人寻宝总决赛，长安大学破风队。</p>
+            <h3>2024 年 11 月，RoboCup 机器人世界杯中国赛 机器人旅游-机器人寻宝（总决赛）国家级一等奖</h3>
+            <p>证书时间为 2024.11，参赛队伍为长安大学破风队。</p>
           </div>
         </article>
         <article class="award">
           <img src="assets/award-transport.jpg" alt="交通运输科技大赛陕西赛区一等奖" />
           <div class="award-body">
-            <h3>2025.4 全国大学生交通运输科技大赛陕西赛区一等奖</h3>
-            <p class="muted">作品：多参数特征融合的钠离子电池健康状态诊断。</p>
+            <h3>2025 年 4 月，第二十届全国大学生交通运输科技大赛陕西赛区 省级一等奖</h3>
+            <p>作品：多参数特征融合的钠离子电池健康状态诊断。</p>
           </div>
         </article>
         <article class="award">
           <img src="assets/award-darkhorse.jpg" alt="2024 无人驾驶方程式黑马奖" />
           <div class="award-body">
-            <h3>2024 无人驾驶方程式黑马奖 / 全国三等奖</h3>
-            <p class="muted">另获 MATLAB/Simulink 建模与仿真三等奖。</p>
+            <h3>2024 年 10 月，中国大学生无人驾驶方程式大赛 国家级三等奖、黑马奖</h3>
+            <p>同期获得中国大学生无人驾驶方程式 MATLAB 与 Simulink 仿真国家级三等奖。</p>
           </div>
         </article>
       </div>
-      <div class="grid-2" style="margin-top:16px;">
+      <div class="grid-2 award-extra">
         <article class="card">
-          <h3>专利</h3>
+          <h3>专利情况</h3>
           <ul>
-            <li>《一种赛车遥控器及方程式赛车》，发明专利，202610111427.1，2026.1，已受理</li>
-            <li>《基于 NRBO 优化模型的电动汽车能耗预测方法及装置》，发明专利，202511068905.7，2025.9</li>
+            <li>《一种赛车遥控器及方程式赛车》，发明专利，专利号：202610111427.1，2026.1，已受理。</li>
+            <li>《基于 NRBO 优化模型的电动汽车能耗预测方法及装置》，发明专利，专利号：202511068905.7，2025.9，已发表。</li>
           </ul>
         </article>
         <article class="card">
           <h3>其他奖项与证书</h3>
           <ul>
-            <li>2026.7 第十四届中国青少年科技创新大赛 中国科协主席奖</li>
-            <li>校级：机械创新设计大赛特等奖、电子焊接一等奖、机器人大赛一等奖、循迹小车三等奖</li>
-            <li>英语四级 498 分，机动车驾驶证 C1</li>
+            <li>2026 年 7 月，第十四届中国青少年科技创新大赛 中国科协主席奖。</li>
+            <li>校级：机械创新设计大赛特等奖、电子焊接一等奖、机器人大赛一等奖、循迹小车三等奖。</li>
+            <li>技能证书：英语四级 498 分，机动车驾驶证 C1。</li>
           </ul>
         </article>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="section-title">
-        <h2>联系方式</h2>
-        <p>公开页面仅保留邮箱和 GitHub</p>
+    <section id="about">
+      <div class="section-head">
+        <h2><span>05</span>关于我</h2>
       </div>
-      <article class="card">
-        <p>邮箱：<a href="mailto:2023900487@chd.edu.cn">2023900487@chd.edu.cn</a></p>
-        <p>GitHub：<a href="https://github.com/zjluforge">github.com/zjluforge</a></p>
-        <p class="muted">求职意向：汽车嵌入式软件开发 / 汽车电子硬件开发</p>
+      <article class="card about-panel">
+        <img class="portrait" src="assets/portrait.jpg" alt="张坚禄证件照" />
+        <div>
+          <h3>张坚禄</h3>
+          <p>长安大学汽车服务工程，汽车电子方向；课程与竞赛项目集中在单片机、车载总线和电池管理。北京经纬恒润 BMS 软件实习，以及大学生方程式 400V BMS、遥控急停系统的软硬件负责人完整项目。</p>
+          <p>长安大学（211、双一流）　汽车服务工程　本科　汽车电子方向　2023.9 – 至今</p>
+          <p>主修课程：电工与电子技术基础、机械设计基础、C 语言基础、汽车理论、电动汽车技术、汽车电子控制基础与单片机原理、SolidWorks 三维造型。</p>
+          <p>求职意向：汽车嵌入式软件开发 / 汽车电子硬件开发</p>
+          <p>邮箱：<a href="mailto:2023900487@chd.edu.cn">2023900487@chd.edu.cn</a></p>
+          <p>GitHub：<a href="https://github.com/zjluforge">github.com/zjluforge</a></p>
+        </div>
       </article>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">张坚禄 · 长安大学汽车电子 · 个人主页</div>
+    <div class="wrap">张坚禄 · 长安大学汽车服务工程 · 汽车电子方向</div>
   </footer>
+  <script src="theme.js"></script>
 </body>
 </html>
